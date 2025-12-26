@@ -1,0 +1,49 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "Enviar",
+      "cancel": "Cancelar",
+      "save": "Guardar",
+      "delete": "Eliminar",
+      "close": "Cerrar",
+      "learnMore": "Aprender más",
+      "tryNow": "Probar ahora",
+      "getStarted": "Comenzar"
+    },
+    "validation": {
+      "required": "Este campo es obligatorio",
+      "email": "Por favor ingrese un correo válido",
+      "minLength": "Debe tener al menos {min} caracteres",
+      "maxLength": "No puede exceder {max} caracteres",
+      "pattern": "Formato inválido"
+    },
+    "status": {
+      "loading": "Cargando...",
+      "success": "Éxito",
+      "error": "Error",
+      "warning": "Advertencia",
+      "info": "Información"
+    }
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "requiresAuth": "Por favor inicie sesión para continuar",
+    "welcome": "¡Bienvenido, {name}!",
+    "loginInitiated": "Redirigiendo a inicio de sesión...",
+    "loginSuccess": "Sesión iniciada con éxito",
+    "logoutSuccess": "Sesión cerrada con éxito"
+  },
+  "pages": {
+    "home": {
+      "title": "Diario de Tenis",
+      "subtitle": "Rastrea tu viaje de tenis",
+      "description": "Un sistema completo para rastrear tus partidos de tenis, estadísticas y mejoras con el tiempo."
+    },
+    "dashboard": {
+      "title": "Panel",
+      "greeting": "¡Bienvenido de nuevo!",
+      "stats": "Tus Estadísticas"
+    }
+  }
+}

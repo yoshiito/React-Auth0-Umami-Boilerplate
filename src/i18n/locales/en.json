@@ -1,0 +1,49 @@
+{
+  "common": {
+    "buttons": {
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "delete": "Delete",
+      "close": "Close",
+      "learnMore": "Learn more",
+      "tryNow": "Try now",
+      "getStarted": "Get started"
+    },
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email",
+      "minLength": "Must be at least {min} characters",
+      "maxLength": "Cannot exceed {max} characters",
+      "pattern": "Invalid format"
+    },
+    "status": {
+      "loading": "Loading...",
+      "success": "Success",
+      "error": "Error",
+      "warning": "Warning",
+      "info": "Information"
+    }
+  },
+  "auth": {
+    "login": "Sign in",
+    "logout": "Sign out",
+    "requiresAuth": "Please sign in to continue",
+    "welcome": "Welcome, {name}!",
+    "loginInitiated": "Redirecting to sign in...",
+    "loginSuccess": "Signed in successfully",
+    "logoutSuccess": "Signed out successfully"
+  },
+  "pages": {
+    "home": {
+      "title": "Tennis Journal",
+      "subtitle": "Track your tennis journey",
+      "description": "A complete system for tracking your tennis matches, statistics, and improvement over time."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "greeting": "Welcome back!",
+      "stats": "Your Statistics"
+    }
+  }
+}
